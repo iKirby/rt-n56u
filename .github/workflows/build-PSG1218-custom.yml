@@ -1,4 +1,4 @@
-name: build K2P_nano
+name: build PSG1218-custom
 
 on: 
   workflow_dispatch:
